@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Store</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header id="header" class="header-white">
+    <div class="container">
+      <!-- Logo -->
+      <div class="logo">
+        <a href="#">FoodStore</a>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Side: CTA + Cart -->
+      <div class="nav-actions">
+        <a href="#order" class="cta-btn">Order Now</a>
+        <a href="#cart" class="cart-icon">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dummy sections for scroll effect -->
+  
+  <section id="menu" style="height:20vh; background:#d3370c;"></section>
+  
+
+</body>
+</html>
+
+<!-- Hero Section -->
+<section id="hero" class="hero-white">
+  <div class="hero-container">
+    <div class="hero-text">
+      <h1 class="hero-title">Fresh & Delicious Food Delivered to Your Doorstep</h1>
+      <p class="hero-subtext">Experience the taste of happiness with every bite!</p>
+      <div class="hero-buttons">
+        <a href="#order" class="btn btn-primary">Order Now</a>
+        <a href="#menu" class="btn btn-secondary">View Menu</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="image/Delicious Food.jpg" alt="Delicious Food">
+    </div>
+  </div>
+</section>
+<!-- Featured Products / Popular Items -->
+<section id="featured" class="featured-section">
+  <div class="container">
+    <h2 class="section-title">🔥 Featured <span>Products</span></h2>
+    <p class="section-subtitle">Our most loved dishes, handpicked just for you.</p>
+
+    <div class="product-grid">
+      <!-- Product Card 1 -->
+      <div class="product-card">
+        <div class="product-badge">Hot</div>
+        <img src="image/Spicy Chicken Burger.jpg" alt="Product 1">
+        <h3 class="product-name">Spicy Chicken Burger</h3>
+        <p class="product-desc">Juicy grilled chicken with fresh veggies and signature sauce.</p>
+        <p class="product-price">$12.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Product Card 2 -->
+      <div class="product-card">
+        <div class="product-badge new">New</div>
+        <img src="image/pexels-anhelina-vasylyk-734724285-34425646.jpg" alt="Product 2">
+        <h3 class="product-name">Veggie Delight Pizza</h3>
+        <p class="product-desc">Crispy crust loaded with fresh vegetables and cheese.</p>
+        <p class="product-price">$14.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Product Card 3 -->
+      <div class="product-card">
+        <img src="image/Classic Cheeseburger.jpg" alt="Product 3">
+        <h3 class="product-name">Classic Cheeseburger</h3>
+        <p class="product-desc">Perfectly grilled beef patty with melted cheese and fresh buns.</p>
+        <p class="product-price">$11.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Product Card 4 -->
+      <div class="product-card">
+        <img src="image/Chocolate Lava Cake.jpg" alt="Product 4">
+        <h3 class="product-name">Chocolate Lava Cake</h3>
+        <p class="product-desc">Warm, gooey chocolate cake topped with vanilla ice cream.</p>
+        <p class="product-price">$6.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Add more products as needed -->
+    </div>
+  </div>
+</section>
+<!-- Special Offers / Promotions -->
+<section id="offers" class="offers-section">
+  <div class="container">
+    <h2 class="section-title">🔥 Special Offers</h2>
+    <p class="section-subtitle">Grab these delicious deals before they're gone!</p>
+
+    <div class="offers-carousel">
+      <!-- Offer Card 1 -->
+      <div class="offer-card">
+        <div class="offer-badge">50% OFF</div>
+        <h3>Combo Meal: Burger + Fries</h3>
+        <p>Enjoy our signature burger with crispy fries at half the price.</p>
+        <a href="#order" class="btn btn-primary">Order Now</a>
+      </div>
+
+      <!-- Offer Card 2 -->
+      <div class="offer-card">
+        <div class="offer-badge">New</div>
+        <h3>Veggie Delight Pizza</h3>
+        <p>Try our fresh veggie pizza with a special introductory price.</p>
+        <a href="#order" class="btn btn-primary">Order Now</a>
+      </div>
+
+      <!-- Offer Card 3 -->
+      <div class="offer-card">
+        <div class="offer-badge">30% OFF</div>
+        <h3>Chocolate Lava Cake</h3>
+        <p>Sweeten your day with our decadent lava cake at a discounted price.</p>
+        <a href="#order" class="btn btn-primary">Order Now</a>
+      </div>
+
+      <!-- Add more cards as needed -->
+    </div>
+  </div>
+</section>
+<!-- Menu / Categories Section -->
+<section id="menu" class="menu-section">
+  <div class="container">
+    <h2 class="section-title">Our Menu</h2>
+    <p class="section-subtitle">Delicious options for every taste!</p>
+
+    <!-- Category Tabs -->
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-category="burgers">Burgers</button>
+      <button class="tab-btn" data-category="pizzas">Pizzas</button>
+      <button class="tab-btn" data-category="drinks">Drinks</button>
+      <button class="tab-btn" data-category="desserts">Desserts</button>
+    </div>
+
+    <!-- Menu Items Grid -->
+    <div class="menu-grid">
+      <!-- Burgers -->
+      <div class="menu-item" data-category="burgers">
+        <img src="image/Burger 1.jpg" alt="Spicy Chicken Burger">
+        <h3>Spicy Chicken Burger 🌶️</h3>
+        <p>Juicy chicken patty with fresh veggies and signature sauce.</p>
+        <p class="price">$12.99</p>
+      </div>
+      <div class="menu-item" data-category="burgers">
+        <img src="image/Classic Cheeseburger.jpg" alt="Classic Cheeseburger">
+        <h3>Classic Cheeseburger</h3>
+        <p>Beef patty with melted cheese, lettuce, tomato, and pickles.</p>
+        <p class="price">$11.99</p>
+      </div>
+
+      <!-- Pizzas -->
+      <div class="menu-item" data-category="pizzas">
+        <img src="image/Pizza 1.jpg" alt="Veggie Delight Pizza">
+        <h3>Veggie Delight Pizza 🌱</h3>
+        <p>Crispy crust topped with fresh veggies and cheese.</p>
+        <p class="price">$14.99</p>
+      </div>
+      <div class="menu-item" data-category="pizzas">
+        <img src="image/Pizza 2.jpg" alt="Pepperoni Pizza">
+        <h3>Pepperoni Pizza</h3>
+        <p>Classic pepperoni with mozzarella cheese and tomato sauce.</p>
+        <p class="price">$15.99</p>
+      </div>
+
+      <!-- Drinks -->
+      <div class="menu-item" data-category="drinks">
+        <img src="image/Fresh Lemonade.jpg" alt="Fresh Lemonade">
+        <h3>Fresh Lemonade</h3>
+        <p>Refreshing lemonade made from organic lemons.</p>
+        <p class="price">$3.99</p>
+      </div>
+      <div class="menu-item" data-category="drinks">
+        <img src="image/Iced Coffee.jpg" alt="Iced Coffee">
+        <h3>Iced Coffee</h3>
+        <p>Cold brew coffee served with ice and cream.</p>
+        <p class="price">$4.99</p>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-item" data-category="desserts">
+        <img src="image/Lava 1.jpg" alt="Chocolate Lava Cake">
+        <h3>Chocolate Lava Cake</h3>
+        <p>Warm chocolate cake with molten center and vanilla ice cream.</p>
+        <p class="price">$6.99</p>
+      </div>
+      <div class="menu-item" data-category="desserts">
+        <img src="image/frudi.jpg" alt="Fruit Tart">
+        <h3>Fruit Tart 🌱</h3>
+        <p>Delicate tart with fresh seasonal fruits and custard.</p>
+        <p class="price">$5.99</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- About Us Section -->
+<section id="about" class="about-section">
+  <div class="container about-container">
+    <!-- Text Side -->
+    <div class="about-text">
+      <h2 class="section-title">About Us</h2>
+      <p class="section-subtitle">We are passionate about delivering fresh and delicious food to our customers.</p>
+      <p>At FoodStore, we believe in using only the freshest ingredients, sourcing locally whenever possible, and maintaining the highest quality standards. Our mission is to bring happiness through food and create memorable experiences for everyone who visits us.</p>
+      <ul class="mission-values">
+        <li>🌱 Fresh, locally sourced ingredients</li>
+        <li>🥗 Healthy and delicious meals</li>
+        <li>🍔 Passion for quality and taste</li>
+        <li>👨‍🍳 Dedicated and skilled team</li>
+      </ul>
+    </div>
+
+    <!-- Image/Video Side -->
+    <div class="about-media">
+      <img src="Image/team.jpg" alt="Our Team">
+      <!-- Optional: <video src="Image/team-video.mp4" autoplay muted loop></video> -->
+    </div>
+  </div>
+</section>
+<!-- Testimonials / Reviews Section -->
+<section id="testimonials" class="testimonials-section">
+  <div class="container">
+    <h2 class="section-title">What Our Customers Say</h2>
+    <p class="section-subtitle">Loved by our amazing customers!</p>
+
+    <div class="testimonial-carousel">
+      <!-- Testimonial 1 -->
+      <div class="testimonial-card">
+        <img src="Image/customer1.jpg" alt="Customer 1">
+        <h3>Jane Doe</h3>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <p>"The food was absolutely delicious! Quick delivery and amazing service."</p>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="testimonial-card">
+        <img src="Image/customer2.jpg" alt="Customer 2">
+        <h3>John Smith</h3>
+        <div class="rating">⭐⭐⭐⭐</div>
+        <p>"Great variety on the menu and everything tastes fresh. Highly recommend!"</p>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="testimonial-card">
+        <img src="Image/customer3.jpg" alt="Customer 3">
+        <h3>Emily Johnson</h3>
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+        <p>"Amazing desserts! The lava cake is my favorite. Will order again."</p>
+      </div>
+
+      <!-- Optional more testimonials -->
+    </div>
+  </div>
+</section>
+<!-- Subscription / Newsletter Section -->
+<section id="subscribe" class="subscribe-section">
+  <div class="container">
+    <h2 class="section-title">Subscribe to Our Newsletter</h2>
+    <p class="section-subtitle">Get exclusive deals, latest menu items, and special offers straight to your inbox!</p>
+
+    <form class="subscribe-form" id="subscribeForm">
+      <input type="email" placeholder="Enter your email" id="emailInput" required>
+      <button type="submit" class="btn btn-primary">Subscribe</button>
+    </form>
+
+    <p id="subscribeMessage" class="subscribe-message"></p>
+  </div>
+</section>
+<!-- Location & Contact Section -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-subtitle">We’d love to hear from you!</p>
+
+    <div class="contact-wrapper">
+      <!-- Map -->
+      <div class="contact-map">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!..." 
+          width="100%" 
+          height="300" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <!-- Contact Info & Form -->
+      <div class="contact-info">
+        <div class="info-block">
+          <h3>Our Address</h3>
+          <p>123 Food Street, Colombo, Sri Lanka</p>
+        </div>
+        <div class="info-block">
+          <h3>Phone</h3>
+          <p>+94 77 123 4567</p>
+        </div>
+        <div class="info-block">
+          <h3>Email</h3>
+          <p>info@foodstore.com</p>
+        </div>
+
+        <div class="social-links">
+          <a href="#" target="_blank">🌐</a>
+          <a href="#" target="_blank">📘</a>
+          <a href="#" target="_blank">📸</a>
+          <a href="#" target="_blank">🐦</a>
+        </div>
+
+        <!-- Optional Contact Form -->
+        <form id="contactForm" class="contact-form">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+        <p id="contactMessage" class="contact-message"></p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Footer Section -->
+<footer class="footer-section">
+  <div class="container footer-container">
+    <!-- Logo -->
+    <div class="footer-logo">
+      <a href="#">FoodStore</a>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+      <a href="#privacy">Privacy Policy</a>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="footer-social">
+      <a href="#" target="_blank">🌐</a>
+      <a href="#" target="_blank">📘</a>
+      <a href="#" target="_blank">📸</a>
+      <a href="#" target="_blank">🐦</a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-copy">
+      <p>© 2025 FoodStore. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
